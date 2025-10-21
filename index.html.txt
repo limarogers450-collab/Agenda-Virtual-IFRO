@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agenda com Lembretes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>📅 Agenda da Turma - GESTÃO COMERCIAL</h1>
+  <p>Preencha as atividades e selecione a data. Os alertas começam às 9h e se repetem a cada 3 horas.</p>
+
+  <form id="form-atividade">
+    <input type="text" id="atividade" placeholder="Digite a atividade..." required />
+    <input type="date" id="data" required />
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <div id="lista-por-data"></div>
+
+  <div class="status" id="status">⏳ Aguardando o primeiro alerta...</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
